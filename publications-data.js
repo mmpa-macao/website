@@ -11,24 +11,24 @@
    檔案放在 publications/ 資料夾（見 publications/README.md）。
    ============================================================ */
 window.MMPA_PUBS = [
-  {
-    issue: 0,
-    date: 'YYYY.MM.DD',
-    cover: 'publications/template-cover.jpg',
-    pdf: 'publications/template.pdf',
-    title: {
-      zh: '範例刊物',
-      en: 'template publication'
-    }
-  },
-  {
-    issue: 1,
-    date: '2026.12.01',   // TODO: 暫定日期，上線前請改成實際出版日期
-    cover: 'publications/yearbook-01-cover.jpg',
-    pdf: 'publications/yearbook-01.pdf',
-    title: {
-      zh: '《追光》第 1 期',
-      en: 'Yearbook — Issue 1'
-    }
-  }
+  // {
+  //   issue: 0,
+  //   date: 'YYYY.MM.DD',
+  //   cover: 'publications/template-cover.jpg',
+  //   pdf: 'publications/template.pdf',
+  //   title: {
+  //     zh: '範例刊物',
+  //     en: 'template publication'
+  //   }
+  // },
+  // {
+  //   issue: 1,
+  //   date: '2026.12.01',   // TODO: 暫定日期，上線前請改成實際出版日期
+  //   cover: 'publications/yearbook-01-cover.jpg',
+  //   pdf: 'publications/yearbook-01.pdf',
+  //   title: {
+  //     zh: '《追光》第 1 期',
+  //     en: 'Yearbook — Issue 1'
+  //   }
+  // }
 ];
